@@ -28,7 +28,7 @@ requirements:
     - setuptools-scm >=8
   run:
     - astropy-base
-    - humanize >=4.15.0
+    - humanize >=4.17.0
     - jinja2
     - ligo-gracedb >=2.16.0
     - ligo.skymap >=1.1.1
